@@ -300,8 +300,6 @@ class ProviderService
 
     private function auth($class, array $config, $provider, $providerType = null)
     {
-        print_r($config);
-        die();
         if (empty($config)) {
             if (!$providerType) {
                 $providerType = explode('\\', $class);
@@ -438,6 +436,7 @@ class ProviderService
         if (strlen($uid) > 64 || !preg_match('#^[a-z0-9_.@-]+$#i', $profileId)) {
             $uid = $provider.'-'.md5($profileId);
         }
+
         return $this->login($uid, $profile, $provider.'-');
     }
 
@@ -531,7 +530,12 @@ class ProviderService
                     }
 
                     if ($groupMapping && isset($groupMapping[$group->gid])) {
-                        $syncGroups[] = (object) array('gid' => $groupMapping[$group->gid]);
+                        $localGroup = $groupMapping[$group->gid];
+                        if ($localGroup === 'disabled') {
+                            $user->setEnabled(false);
+                        } else {
+                            $syncGroups[] = (object) array('gid' => $localGroup);
+                        }
                     }
                     $autoGroup = $newGroupPrefix.$group->gid;
                     $group->gid = $autoGroup;
