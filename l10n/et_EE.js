@@ -44,6 +44,7 @@ OC.L10N.register(
     "Allow login only for specified guilds" : "Luba sisselogimine vaid kindla gildi liikmetele",
     "Use guild nick" : "Kasuta gildi hüüdnime",
     "Add group mapping" : "Lisa gruppide vastendamine",
+    "Disabled accounts" : "Väljalülitatud kasutajakonto",
     "Disable auto create new users" : "Lülita uute kasutajate automaatne loomine välja",
     "Allow users to connect social logins with their account" : "Võimaldab kasutajate sisselogimist sotsiaalvõrgustiku teenuse kasutajakonto alusel",
     "Update user profile every login" : "Uuenda kasutajaprofiili igal sisselogimisel",

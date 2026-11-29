@@ -44,6 +44,7 @@
     "Allow login only for specified guilds" : "Leyfa aðeins innskráningu frá tilteknum gildum",
     "Use guild nick" : "Nota gælunafn gildis",
     "Add group mapping" : "Bæta við venslum hópa",
+    "Disabled accounts" : "Óvirkir aðgangar",
     "Disable auto create new users" : "Gera óvirkt að búa sjálfvirkt til nýja notendur",
     "Allow users to connect social logins with their account" : "Gera notendum kleift að tengja innskráningar á samfélagsnet við aðganginn sinn",
     "Prevent creating an account if the email address exists in another account" : "Koma í veg fyrir gerð aðgangs ef tölvupóstfang er notað á öðrum aðgangi",

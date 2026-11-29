@@ -45,6 +45,7 @@
     "Allow login only for specified guilds" : "Permite autentificarea doar pentru serverele specificate",
     "Use guild nick" : "Folosește pseudonimul de pe server",
     "Add group mapping" : "Adaugă o asociere de grupuri",
+    "Disabled accounts" : "Conturi dezactivate",
     "Disable auto create new users" : "Dezactivează crearea automată a utilizatorilor noi",
     "Allow users to connect social logins with their account" : "Permite utilizatorilor să-și conecteze contul cu autentificări sociale",
     "Prevent creating an account if the email address exists in another account" : "Nu crea un cont dacă adresa de e-mail există deja în alt cont",

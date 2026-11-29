@@ -5,6 +5,7 @@ OC.L10N.register(
     "None" : "Nema",
     "Team ID" : "ID tima",
     "Secret" : "Tajno",
+    "Disabled accounts" : "Onemogućeni računi",
     "Title" : "Naslov",
     "Client Secret" : "Tajni ključ klijenta",
     "Scope" : "Opseg",

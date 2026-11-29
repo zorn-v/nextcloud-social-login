@@ -22,6 +22,7 @@ OC.L10N.register(
     "App id" : "Sovellustunniste",
     "Secret" : "Salainen",
     "Add group mapping" : "Lisää ryhmämääritys",
+    "Disabled accounts" : "Käytöstä poistetut tilit",
     "Automatically create groups if they do not exists" : "Luo ryhmät automaattisesti jos niitä ei ole olemassa",
     "Hide default login" : "Piilota oletuskirjautuminen",
     "Custom OpenID Connect" : "Mukautettu OpenID Connect",

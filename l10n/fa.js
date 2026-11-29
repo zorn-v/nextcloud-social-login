@@ -47,6 +47,7 @@ OC.L10N.register(
     "Allow login only for specified guilds" : "اجازه ورود فقط برای سرورهای مشخص",
     "Use guild nick" : "استفاده از نام مستعار سرور",
     "Add group mapping" : "افزودن نگاشت گروه",
+    "Disabled accounts" : "حساب‌های غیرفعال",
     "Disable auto create new users" : "غیرفعال کردن ایجاد خودکار کاربران جدید",
     "Allow users to connect social logins with their account" : "اجازه اتصال ورودهای اجتماعی به حساب کاربری",
     "Prevent creating an account if the email address exists in another account" : "جلوگیری از ایجاد حساب در صورت وجود آدرس ایمیل در حساب دیگر",

@@ -4,6 +4,7 @@ OC.L10N.register(
     "Save" : "Хадгалах",
     "None" : "юу ч үгүй",
     "Team ID" : "Багийн ID",
+    "Disabled accounts" : "Идэвхгүй бүртгэлүүд",
     "Title" : "Цол/Албан тушаал",
     "Scope" : "Хамрах хүрээ"
 },

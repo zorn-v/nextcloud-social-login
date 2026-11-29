@@ -7,6 +7,7 @@ OC.L10N.register(
     "None" : "없음",
     "Team ID" : "팀 아이디",
     "Secret" : "비밀",
+    "Disabled accounts" : "비활성화된 계정",
     "Title" : "제목",
     "Client Secret" : "클라이언트 비밀 값",
     "Scope" : "범위"

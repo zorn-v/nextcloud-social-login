@@ -34,6 +34,7 @@ OC.L10N.register(
     "Default group" : "Standaardgroep",
     "Team ID" : "Team-ID",
     "Secret" : "Vertrouwelijk",
+    "Disabled accounts" : "Uitgeschakelde accounts",
     "Title" : "Titel",
     "Client Secret" : "Client Geheim",
     "Scope" : "Scope",

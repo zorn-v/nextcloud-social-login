@@ -45,6 +45,7 @@
     "Allow login only for specified guilds" : "پەقەت بەلگىلەنگەن گىلەملەر ئۈچۈن كىرىشكە رۇخسەت قىلىڭ",
     "Use guild nick" : "Guild لەقەمنى ئىشلىتىڭ",
     "Add group mapping" : "گۇرۇپپا خەرىتىسىنى قوشۇڭ",
+    "Disabled accounts" : "ھېسابات چەكلەنگەن",
     "Disable auto create new users" : "ئاپتوماتىك يېڭى ئىشلەتكۈچى قۇرۇشنى چەكلەڭ",
     "Allow users to connect social logins with their account" : "ئىشلەتكۈچىلەرنىڭ ئىجتىمائىي ھېساباتنى ھېساباتى بىلەن ئۇلىشىغا يول قويۇڭ",
     "Prevent creating an account if the email address exists in another account" : "ئەگەر ئېلېكترونلۇق خەت ئادرېسى باشقا ھېساباتتا بولسا ، ھېسابات قۇرۇشنىڭ ئالدىنى ئالىدۇ",

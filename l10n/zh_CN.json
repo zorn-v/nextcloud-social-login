@@ -28,6 +28,7 @@
     "Allow login only for specified organizations" : "仅允许来自特定组织的登录",
     "Allow login only for specified workspace" : "仅允许来自特定工作空间的登录",
     "Add group mapping" : "新增群组映射",
+    "Disabled accounts" : "禁用账号",
     "Disable auto create new users" : "禁止自动创建新用户",
     "Allow users to connect social logins with their account" : "允许用户将他们的账号与 social login 关联",
     "Prevent creating an account if the email address exists in another account" : "如果电子邮件地址已存在于另外一个账号中，则阻止创建账号",

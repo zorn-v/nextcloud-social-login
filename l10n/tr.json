@@ -45,6 +45,7 @@
     "Allow login only for specified guilds" : "Yalnızca belirtilen topluluklar ile oturum açılabilsin",
     "Use guild nick" : "Guild takma adı kullanılsın",
     "Add group mapping" : "Grup eşleştirmesi ekle",
+    "Disabled accounts" : "Kullanımdan kaldırılmış hesaplar",
     "Disable auto create new users" : "Otomatik olarak yeni kullanıcı oluşturulamasın",
     "Allow users to connect social logins with their account" : "Kullanıcılar hesaplarını sosyal ağ ile oturum açmak için ilişkilendirebilsin",
     "Prevent creating an account if the email address exists in another account" : "E-posta adresini kullanan başka bir hesap varsa yeni hesap eklenemesin",

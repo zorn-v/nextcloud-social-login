@@ -45,6 +45,7 @@
     "Allow login only for specified guilds" : "Leisti prisijungti tik nurodytoms gildijoms",
     "Use guild nick" : "Naudokite gildijos slapyvardį",
     "Add group mapping" : "Pridėti grupės susiejimą",
+    "Disabled accounts" : "Išjungtos paskyros",
     "Disable auto create new users" : "Išjungti automatinį naujų vartotojų kūrimą",
     "Allow users to connect social logins with their account" : "Leisti vartotojams susieti socialinių tinklų prisijungimus su savo paskyra",
     "Prevent creating an account if the email address exists in another account" : "Neleisti kurti paskyros, jei el. pašto adresas jau yra kitoje paskyroje",

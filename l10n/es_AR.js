@@ -4,6 +4,7 @@ OC.L10N.register(
     "Save" : "Guardar",
     "None" : "Ninguno",
     "Secret" : "Secreto",
+    "Disabled accounts" : "Cuentas deshabilitadas",
     "Title" : "Título",
     "Scope" : "Alcance"
 },

@@ -45,6 +45,7 @@
     "Allow login only for specified guilds" : "Permitir o acceso só para os gremios especificados",
     "Use guild nick" : "Usar alcume do gremio",
     "Add group mapping" : "Engadir asignación de grupos",
+    "Disabled accounts" : "Contas desactivadas",
     "Disable auto create new users" : "Desactivar a creación automática de novos usuarios",
     "Allow users to connect social logins with their account" : "Permitir aos usuarios conectar os accesos sociais coa súa conta",
     "Prevent creating an account if the email address exists in another account" : "Evitar a creación dunha conta se o enderezo de correo-e existe noutra conta",

@@ -45,6 +45,7 @@
     "Allow login only for specified guilds" : "Να επιτρέπεται η σύνδεση μόνο για καθορισμένους διακομιστές (guilds)",
     "Use guild nick" : "Χρήση ψευδωνύμου διακομιστή (guild nick)",
     "Add group mapping" : "Προσθήκη αντιστοίχισης ομάδων",
+    "Disabled accounts" : "Απενεργοποιημένοι λογαριασμοί",
     "Disable auto create new users" : "Απενεργοποίηση αυτόματης δημιουργίας νέων χρηστών",
     "Allow users to connect social logins with their account" : "Να επιτρέπεται στους χρήστες να συνδέουν λογαριασμούς κοινωνικών δικτύων με τον λογαριασμό τους",
     "Prevent creating an account if the email address exists in another account" : "Αποτροπή δημιουργίας λογαριασμού εάν η διεύθυνση ηλεκτρονικού ταχυδρομείου υπάρχει σε άλλο λογαριασμό",

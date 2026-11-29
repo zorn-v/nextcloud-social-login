@@ -7,6 +7,7 @@ OC.L10N.register(
     "None" : "なし",
     "Team ID" : "チームID",
     "Secret" : "シークレットキー",
+    "Disabled accounts" : "無効なアカウント",
     "Title" : "タイトル",
     "Client Secret" : "クライアントシークレットキー",
     "Scope" : "スコープ"

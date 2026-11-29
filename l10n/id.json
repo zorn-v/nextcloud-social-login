@@ -45,6 +45,7 @@
     "Allow login only for specified guilds" : "Izinkan masuk hanya untuk guild yang ditentukan",
     "Use guild nick" : "Gunakan nama panggilan guild",
     "Add group mapping" : "Tambahkan pemetaan grup",
+    "Disabled accounts" : "Akun dinonaktifkan",
     "Disable auto create new users" : "Nonaktifkan pembuatan pengguna baru secara otomatis",
     "Allow users to connect social logins with their account" : "Izinkan pengguna menghubungkan login sosial dengan akun mereka",
     "Prevent creating an account if the email address exists in another account" : "Cegah pembuatan akun jika alamat email sudah ada di akun lain",

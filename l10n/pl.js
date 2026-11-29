@@ -15,6 +15,7 @@ OC.L10N.register(
     "Team ID" : "ID Team",
     "Secret" : "Tajny klucz",
     "Allow login only for specified workspace" : "Zezwalaj na logowanie tylko w określonym obszarze roboczym",
+    "Disabled accounts" : "Wyłączone konta",
     "Title" : "Tytuł",
     "Client Secret" : "Tajny klucz klienta",
     "Scope" : "Zakres",

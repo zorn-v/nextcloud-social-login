@@ -45,6 +45,7 @@
     "Allow login only for specified guilds" : "Tillåt endast inloggning för angivna Discord-servrar",
     "Use guild nick" : "Använd smeknamn på Discord-servern",
     "Add group mapping" : "Lägg till gruppmappning",
+    "Disabled accounts" : "Inaktiverade konton",
     "Disable auto create new users" : "Inaktivera automatiskt skapande av nya användare",
     "Allow users to connect social logins with their account" : "Tillåt användare att ansluta sociala inloggningar till sitt konto",
     "Prevent creating an account if the email address exists in another account" : "Förhindra att ett konto skapas om e-postadressen används av ett annat konto",

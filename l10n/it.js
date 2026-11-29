@@ -8,6 +8,7 @@ OC.L10N.register(
     "None" : "Nessuno",
     "Team ID" : "ID team",
     "Secret" : "Segreta",
+    "Disabled accounts" : "Account disabilitati",
     "Title" : "Titolo",
     "Client Secret" : "Segreto del client",
     "Scope" : "Ambito",

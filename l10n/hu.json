@@ -45,6 +45,7 @@
     "Allow login only for specified guilds" : "Bejelentkezés engedélyezése csak a megadott szerverek esetén",
     "Use guild nick" : "Szerveren használt becenév használata",
     "Add group mapping" : "Csoportleképzés hozzáadása",
+    "Disabled accounts" : "Letiltott felhasználók",
     "Disable auto create new users" : "Új felhasználók automatikus létrehozásának kikapcsolása",
     "Allow users to connect social logins with their account" : "Engedélyezés, hogy a felhasználók hozzákapcsolják a közösségi bejelentkezéseiket a fiókjukhoz",
     "Prevent creating an account if the email address exists in another account" : "A fiók létrehozásának megakadályozása, ha az e-mail-cím már létezik egy másik fiókban",

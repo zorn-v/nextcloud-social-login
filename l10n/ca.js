@@ -5,6 +5,7 @@ OC.L10N.register(
     "None" : "Només una vegada",
     "Team ID" : "ID de l'equip",
     "Secret" : "Secret",
+    "Disabled accounts" : "Comptes desactivats",
     "Title" : "Títol",
     "Client Secret" : "Secret del client",
     "Scope" : "Abast",

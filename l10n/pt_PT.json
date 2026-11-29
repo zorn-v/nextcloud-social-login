@@ -44,6 +44,7 @@
     "Allow login only for specified guilds" : "Permitir login apenas para guildas especificadas",
     "Use guild nick" : "Usar apelido da guilda",
     "Add group mapping" : "Adicionar mapeamento de grupo",
+    "Disabled accounts" : "Contas desativadas",
     "Disable auto create new users" : "Desativar criação automática de novos usuários",
     "Allow users to connect social logins with their account" : "Permitir que usuários conectem logins sociais às suas contas",
     "Update user profile every login" : "Atualizar perfil do usuário a cada login",

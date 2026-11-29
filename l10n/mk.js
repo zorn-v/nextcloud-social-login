@@ -10,6 +10,7 @@ OC.L10N.register(
     "Save" : "Зачувај",
     "None" : "Ништо",
     "Secret" : "Тајна",
+    "Disabled accounts" : "Оневозможени сметки",
     "Title" : "Наслов",
     "Scope" : "Опсег",
     "Disable password confirmation on settings change" : "Оневозможи потврдување на лозинка при промена на параметрите"

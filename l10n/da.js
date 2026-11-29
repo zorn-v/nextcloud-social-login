@@ -47,6 +47,7 @@ OC.L10N.register(
     "Allow login only for specified guilds" : "Tillad kun login for de angivne Discord-servere",
     "Use guild nick" : "Brug kaldenavnet fra Discord-serveren",
     "Add group mapping" : "Tilføj gruppetilknytning",
+    "Disabled accounts" : "Deaktiverede konti",
     "Disable auto create new users" : "Opret ikke nye brugere automatisk",
     "Allow users to connect social logins with their account" : "Tillad brugere at forbinde sociale logins med deres konto",
     "Prevent creating an account if the email address exists in another account" : "Opret ikke en konto, hvis e-mailadressen findes på en anden konto",

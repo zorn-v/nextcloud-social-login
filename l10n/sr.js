@@ -47,6 +47,7 @@ OC.L10N.register(
     "Allow login only for specified guilds" : "Дозоли пријаву само за одређене гилде",
     "Use guild nick" : "Користи надимак гилде",
     "Add group mapping" : "Додај мапирање групе",
+    "Disabled accounts" : "Искључени налози",
     "Disable auto create new users" : "Искључи аутоматско креирање нових корисника",
     "Allow users to connect social logins with their account" : "Дозвољава да корисници повежу пријављивања на друштвене мреже са својим налогом",
     "Prevent creating an account if the email address exists in another account" : "Спречи креирање налога ако и-мејл адреса већ постоји у другом налогу",

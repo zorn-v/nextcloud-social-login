@@ -42,6 +42,7 @@
     "Allow login only for specified workspace" : "Baimendu konektatzea zehazturiko Bitbucket lantokiei (workspace) soilik",
     "Allow login only for specified guilds" : "Baimendu konektatzea zehazturiko Discord gremioei (guild) soilik",
     "Add group mapping" : "Gehitu taldeen mapatzea",
+    "Disabled accounts" : "Kontu desgaituak",
     "Disable auto create new users" : "Desgaitu erabiltzaile berriak automatikoki sortzeko aukera",
     "Allow users to connect social logins with their account" : "Baimena eman erabitzaileei Social bidez beraien kontura konektatzeko",
     "Prevent creating an account if the email address exists in another account" : "Eragotzi kontu berriak sortzea, emaila dagoeneko existitzen baldin bada beste kontu batean",

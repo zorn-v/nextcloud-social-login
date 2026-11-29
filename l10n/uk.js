@@ -46,6 +46,7 @@ OC.L10N.register(
     "Allow login only for specified guilds" : "Дозволити вхід лише для вказаних гільдій",
     "Use guild nick" : "Використовуйте нік гільдії",
     "Add group mapping" : "Додати групове зіставлення",
+    "Disabled accounts" : "Вимкнені",
     "Disable auto create new users" : "Вимкнути автоматичне створення нових користувачів",
     "Allow users to connect social logins with their account" : "Дозволити користувачам асоціювати облікові записи соцмереж зі своїм обліковим записом",
     "Prevent creating an account if the email address exists in another account" : "Заборонити створення акаунта, якщо адреса електронної пошти існує в іншому акаунті",

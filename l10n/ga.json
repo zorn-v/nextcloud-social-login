@@ -45,6 +45,7 @@
     "Allow login only for specified guilds" : "Ceadaigh logáil isteach ach amháin le haghaidh guilds sonraithe",
     "Use guild nick" : "Bain úsáid as guild nick",
     "Add group mapping" : "Cuir mapáil ghrúpa leis",
+    "Disabled accounts" : "Cuntais faoi mhíchumas",
     "Disable auto create new users" : "Díchumasaigh uathchruthaithe úsáideoirí nua",
     "Allow users to connect social logins with their account" : "Lig d'úsáideoirí logáil isteach sóisialta a nascadh lena gcuntas",
     "Prevent creating an account if the email address exists in another account" : "Cosc ar chuntas a chruthú má tá an seoladh ríomhphoist i gcuntas eile",

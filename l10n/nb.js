@@ -46,6 +46,7 @@ OC.L10N.register(
     "Allow login only for specified guilds" : "Tillat innlogging kun for spesifiserte laug",
     "Use guild nick" : "Bruk klankallenavn",
     "Add group mapping" : "Legg til gruppekartlegging",
+    "Disabled accounts" : "Deaktiverte kontoer",
     "Disable auto create new users" : "Deaktiver automatisk opprettelse av nye brukere",
     "Allow users to connect social logins with their account" : "Tillat brukere å koble sosiale pålogginger til kontoen sin",
     "Prevent creating an account if the email address exists in another account" : "Forhindre å opprette en konto hvis e-postadressen finnes i en annen konto",

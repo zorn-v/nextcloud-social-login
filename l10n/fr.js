@@ -47,6 +47,7 @@ OC.L10N.register(
     "Allow login only for specified guilds" : "Autoriser la connexion uniquement pour la guilde spécifiée",
     "Use guild nick" : "Utiliser guild nick",
     "Add group mapping" : "Ajouter une correspondance de groupe",
+    "Disabled accounts" : "Comptes désactivés",
     "Disable auto create new users" : "Désactiver la création automatique d'utilisateurs",
     "Allow users to connect social logins with their account" : "Autoriser les utilisateurs à se connecter à leur compte via Social",
     "Prevent creating an account if the email address exists in another account" : "Empêcher la création d'un utilisateur si son adresse e-mail est déjà utilisée par un autre compte",

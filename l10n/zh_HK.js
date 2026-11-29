@@ -47,6 +47,7 @@ OC.L10N.register(
     "Allow login only for specified guilds" : "僅允許特定公會登入",
     "Use guild nick" : "使用公會暱稱",
     "Add group mapping" : "新增群組對應",
+    "Disabled accounts" : "已停用帳戶",
     "Disable auto create new users" : "停用自動建立新用戶功能",
     "Allow users to connect social logins with their account" : "允許用戶將他們的帳戶與社交登入連結",
     "Prevent creating an account if the email address exists in another account" : "若電郵地址已存在於另一個帳戶中，則阻止建立帳戶",

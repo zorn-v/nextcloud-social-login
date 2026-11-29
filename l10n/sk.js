@@ -47,6 +47,7 @@ OC.L10N.register(
     "Allow login only for specified guilds" : "Povoliť prihlasovanie iba pre zadané skupiny (guilds)",
     "Use guild nick" : "Použiť prezývku zo servera",
     "Add group mapping" : "Pridať mapovanie skupiny",
+    "Disabled accounts" : "Zakázané účty",
     "Disable auto create new users" : "Zakázať automatické vytváranie nových používateľov",
     "Allow users to connect social logins with their account" : "Povoliť používateľom prepojiť prihlásenie cez sociálne siete so svojím účtom",
     "Prevent creating an account if the email address exists in another account" : "Zabrániť vytvoreniu účtu, ak e-mailová adresa existuje v inom účte",

@@ -5,6 +5,7 @@ OC.L10N.register(
     "None" : "ບໍ່ມີ",
     "Team ID" : "Team ID",
     "Secret" : "Secret",
+    "Disabled accounts" : "Disabled accounts",
     "Title" : "ຫົວຂໍ້",
     "Scope" : "Scope"
 },

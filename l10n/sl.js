@@ -10,6 +10,7 @@ OC.L10N.register(
     "None" : "Brez",
     "Team ID" : "ID Skupine",
     "Secret" : "Skrivna koda",
+    "Disabled accounts" : "Onemogočeni računi",
     "Title" : "Naziv",
     "Client Secret" : "Skrivni ključ odjemalca",
     "Scope" : "Obseg",

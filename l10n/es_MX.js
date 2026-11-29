@@ -40,6 +40,7 @@ OC.L10N.register(
     "Allow login only for specified workspace" : "Permitir ingreso sólo para el espacio de trabajo especificado",
     "Allow login only for specified guilds" : "Permitir ingreso sólo para los gremios especificados",
     "Add group mapping" : "Añadir asignación de grupo",
+    "Disabled accounts" : "Cuentas deshabilitadas",
     "Disable auto create new users" : "Deshabilitar la creación automática de nuevos usuarios",
     "Allow users to connect social logins with their account" : "Permitir a los usuarios conectar social logins con su cuenta",
     "Prevent creating an account if the email address exists in another account" : "Impedir la creación de una cuenta si la dirección de correo electrónico ya existe en otra cuenta",
