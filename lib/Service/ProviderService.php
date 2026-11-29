@@ -259,6 +259,7 @@ class ProviderService
                     $config = array_merge([
                         'callback'          => $callbackUrl,
                         'default_group'     => $prov['defaultGroup'],
+                        'createDisabledUsers' => $prov['createDisabledUsers'],
                     ], $this->applyConfigMapping($type, $prov));
 
                     if (isset($config['endpoints']['authorize_url']) && strpos($config['endpoints']['authorize_url'], '?') !== false) {
@@ -299,6 +300,8 @@ class ProviderService
 
     private function auth($class, array $config, $provider, $providerType = null)
     {
+        print_r($config);
+        die();
         if (empty($config)) {
             if (!$providerType) {
                 $providerType = explode('\\', $class);
@@ -426,6 +429,7 @@ class ProviderService
         }
 
         $profile->data['default_group'] = $config['default_group'];
+        $profile->data['disabled'] = $config['createDisabledUsers'] ?? false;
 
         if ($provider === 'telegram') {
             $provider = 'tg'; //For backward compatibility
@@ -434,10 +438,10 @@ class ProviderService
         if (strlen($uid) > 64 || !preg_match('#^[a-z0-9_.@-]+$#i', $profileId)) {
             $uid = $provider.'-'.md5($profileId);
         }
-        return $this->login($uid, $profile, $provider.'-', $config);
+        return $this->login($uid, $profile, $provider.'-');
     }
 
-    private function login($uid, Profile $profile, $newGroupPrefix = '', array $config = [])
+    private function login($uid, Profile $profile, $newGroupPrefix = '')
     {
         $user = $this->userManager->get($uid);
         if (null === $user) {
@@ -484,7 +488,7 @@ class ProviderService
             $userPassword = '1@aA'.substr(base64_encode(random_bytes(64)), 0, 30);
             $user = $this->userManager->createUser($uid, $userPassword);
 
-            if (!empty($config['createDisabledUsers'])) {
+            if ($profile->data['disabled']) {
                 $user->setEnabled(false);
             }
 
