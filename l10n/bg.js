@@ -41,6 +41,7 @@ OC.L10N.register(
     "Allow login only for specified workspace" : "Разрешаване на вписване само за определено работно пространство",
     "Allow login only for specified guilds" : "Разрешаване на вписване само за определени гилдии",
     "Add group mapping" : "Добавяне на групово съпоставяне",
+    "Disabled accounts" : "Неактивни профили",
     "Disable auto create new users" : "Деактивиране на автоматичното създаване на нови потребители",
     "Allow users to connect social logins with their account" : "Разрешаване на потребителите да свързват влизанията си в социалните мрежи с техният профил",
     "Prevent creating an account if the email address exists in another account" : "Предотвратяване на създаването на профил, ако имейл адресът съществува в друг профил",

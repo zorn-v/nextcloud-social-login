@@ -46,6 +46,7 @@ OC.L10N.register(
     "Allow login only for specified guilds" : "السماح بتسجيل الدخول للاتحادات المحددة فقط",
     "Use guild nick" : "إستعمِل لقب النقابة أو الرابطة",
     "Add group mapping" : "تعيين إضافة المجموعة",
+    "Disabled accounts" : "حسابات معطلة",
     "Disable auto create new users" : "تعطيل إنشاء المستخدمين الجدد تلقائيًا",
     "Allow users to connect social logins with their account" : "السماح للمستخدمين بربط عمليات تسجيل الدخول الاجتماعية بحساباتهم",
     "Prevent creating an account if the email address exists in another account" : "منع إنشاء حساب إذا كان عنوان البريد الإلكتروني موجودًا في حساب آخر",

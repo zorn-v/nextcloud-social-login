@@ -9,6 +9,7 @@ OC.L10N.register(
     "Team ID" : "ID d'equipu",
     "Key content" : "Conteníu de la clave",
     "Secret" : "Secretu",
+    "Disabled accounts" : "Cuentes desactivaes",
     "Internal name" : "Nome internu",
     "Title" : "Tñitulu",
     "Authorize url" : "URL de l'autorización",

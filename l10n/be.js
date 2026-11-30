@@ -4,6 +4,7 @@ OC.L10N.register(
     "Save" : "Захаваць",
     "None" : "Няма",
     "Team ID" : "Ідэнтыфікатар каманды",
+    "Disabled accounts" : "Адключаныя ўліковыя запісы",
     "Title" : "Загаловак",
     "Token url" : "URL-адрас токена",
     "Display name claim (optional)" : "Заява на імя для паказу (неабавязкова)",
