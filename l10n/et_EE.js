@@ -28,7 +28,7 @@ OC.L10N.register(
     "Confirm remove" : "Kinnita eemaldamine",
     "Save" : "Salvesta",
     "Button style" : "Nupu stiil",
-    "None" : "Pole",
+    "None" : "Puudub",
     "Default group" : "Vaikimisi grupp",
     "Add default provider" : "Lisa vaikimisi teenusepakkuja",
     "Services ID" : "Teenuste tunnus",
