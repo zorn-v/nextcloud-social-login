@@ -305,7 +305,7 @@ class ProviderService
                 $providerType = explode('\\', $class);
                 $providerType = end($providerType);
             }
-            throw new LoginException($this->l->t('Unknown %s provider: "%s"', [$providerType, $provider]));
+            throw new LoginException($this->l->t('Unknown %1$s provider: "%2$s"', [$providerType, $provider]));
         }
         if ($redirectUrl = $this->request->getParam('login_redirect_url')) {
             $this->session->set('login_redirect_url', $redirectUrl);
@@ -340,7 +340,7 @@ class ProviderService
             $profileHd = preg_match('#@(.+)#', $profile->email, $m) ? $m[1] : null;
             $allowedHd = array_map('trim', explode(',', $config['authorize_url_parameters']['hd']));
             if (!in_array($profileHd, $allowedHd)) {
-                throw new LoginException($this->l->t('Login from %s domain is not allowed for %s provider', [$profileHd, $provider]));
+                throw new LoginException($this->l->t('Login from %1$s domain is not allowed for %2$s provider', [$profileHd, $provider]));
             }
         }
 
@@ -682,7 +682,7 @@ class ProviderService
 
             $template->setSubject($this->l->t('New user created'));
             $template->addHeader();
-            $template->addBodyText($this->l->t('User %s (%s) just created via social login', [$displayName, $uid]));
+            $template->addBodyText($this->l->t('User %1$s (%2$s) just created via social login', [$displayName, $uid]));
             $template->addFooter();
 
             $message = $this->mailer->createMessage();
