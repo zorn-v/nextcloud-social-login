@@ -35,7 +35,7 @@ OC.L10N.register(
     "Create users with disabled account" : "Benutzer mit deaktiviertem Konto erstellen",
     "Add default provider" : "Standardanbieter hinzufügen",
     "Services ID" : "Dienste-ID",
-    "App id" : "App-Id",
+    "App id" : "App-ID",
     "Team ID" : "Team-ID",
     "Key ID" : "Schlüssel-ID",
     "Key content" : "Schlüsselinhalt",
