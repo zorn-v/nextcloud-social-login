@@ -30,7 +30,7 @@ OC.L10N.register(
     "Confirm remove" : "Entfernen bestätigen",
     "Save" : "Speichern",
     "Button style" : "Knopf-Stil",
-    "None" : "Nicht kategorisierte Rezepte",
+    "None" : "Keine",
     "Default group" : "Standardgruppe",
     "Create users with disabled account" : "Benutzer mit deaktiviertem Konto erstellen",
     "Add default provider" : "Standardanbieter hinzufügen",
