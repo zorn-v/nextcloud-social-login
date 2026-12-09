@@ -26,7 +26,7 @@ OC.L10N.register(
     "Social login via OAuth or OpenID" : "Social Login über OAuth oder OpenID",
     "Settings for social login successfully saved" : "Einstellungen für Social Login gespeichert",
     "Some error occurred while saving settings" : "Beim Speichern der Einstellungen ist ein Fehler aufgetreten",
-    "Do you really want to remove {providerTitle} provider ?" : "Möchten Sie wirklich den Anbieter {providerTitle} entfernen?",
+    "Do you really want to remove {providerTitle} provider ?" : "Anbieter {providerTitle} wirklich entfernen?",
     "Confirm remove" : "Entfernen bestätigen",
     "Save" : "Speichern",
     "Button style" : "Knopf-Stil",
