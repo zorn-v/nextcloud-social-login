@@ -9,7 +9,7 @@
         {{ group }}
       </option>
       <option value="disabled" :selected="mapping.local === 'disabled'">
-        {{ t('settings', 'Disabled accounts') }}
+        {{ t(appName, 'Disabled accounts') }}
       </option>
     </select>
     <span class="group-mapping-remove" @click="$emit('remove', mappingIdx)">x</span>
