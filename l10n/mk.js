@@ -2,7 +2,6 @@ OC.L10N.register(
     "sociallogin",
     {
     "Log in with %s" : "Најава со %s",
-    "User %s (%s) just created via social login" : "Креиран е корисник %s (%s) преку социјална мрежа",
     "Social login" : "Најава со социјални мрежи",
     "Social Login" : "Најава со социјални мрежи",
     "Social login via OAuth or OpenID" : "Најава со социјални мрежи со OAuth или OpenID",

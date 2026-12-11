@@ -6,7 +6,6 @@
     "Auto creating new users is disabled" : "Uusien käyttäjien automaattinen luominen on pois käytöstä",
     "Email already registered" : "Sähköpostiosoite on jo käytössä",
     "New user created" : "Uusi käyttäjä luotu",
-    "User %s (%s) just created via social login" : "Käyttäjä %s (%s) luotu sosiaalisen kirjautumisen kautta",
     "Social login" : "Sosiaalinen kirjautuminen",
     "Social Login" : "Sosiaalinen kirjautuminen",
     "Social login via OAuth or OpenID" : "Sosiaalinen kirjautuminen OAuthilla tai OpenID:llä",
